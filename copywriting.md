@@ -14,4 +14,8 @@ To make copywriting changes:
 
 7. Repeat steps 4-6 until you're happy with the changes you've made.
 
-8. Issue a [pull request](https://github.com/mozilla/openbadges.org/pull/new/copywriting) to request that your changes be made to the live site.
+8. Issue a **pull request** to request that your changes be made to the live site. You'll need to set it up as follows (feel free to ask a developer for help):
+<table>
+<tr><td>Base branch</td><td>Head branch</td></tr>
+<tr><td>mozilla/openbadges.org@development</td><td>mozilla/openbadges.org@copywriting</td></tr>
+</table>
