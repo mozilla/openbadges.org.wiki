@@ -19,3 +19,12 @@ To make copywriting changes:
 <tr><td>Base branch</td><td>Head branch</td></tr>
 <tr><td>mozilla/openbadges.org@development</td><td>mozilla/openbadges.org@copywriting</td></tr>
 </table>
+
+## Issuing a Pull Request
+1. Click the **Pull Request** button in the upper right, just under your username. (Or just [click here](https://github.com/mozilla/openbadges.org/pull/new/development).)
+2. Click the **Change Commits** button on the top right.
+3. In the left-hand **Base branch** box, select *mozilla/openbadges.org* from the drop-down, and change the textbox to *development*.
+4. In the right-hand **Head branch** box, make sure the drop-down says *mozilla/openbadges.org* and change the textbox to *copywriting*.
+5. Click **Update Commit Range** at the bottom right.
+6. The next screen should say something like: "You're asking **mozilla** to pull 1 commit into **development** from **copywriting**"
+7.  The **Commits** tab should show only your changes. If so, click **Send Pull Request** from the **Preview Discussion** panel, and you're done.
