@@ -1,6 +1,6 @@
 To make copywriting changes:
 
-1. Open [https://github.com/mozilla/openbadges.org/wiki/copywriting](https://github.com/mozilla/openbadges.org/wiki/copywriting) in one window or tab.
+1. Open [http://openbadges.mikeandcordelia.com/en-US/](http://openbadges.mikeandcordelia.com/en-US/) in one window or tab.
 
 2. In another window or tab, open the [template directory](https://github.com/mozilla/openbadges.org/tree/copywriting/templates).
 
@@ -10,7 +10,7 @@ To make copywriting changes:
 
 5. Add a meaningful commit message describing your change.
 
-6. Reload https://github.com/mozilla/openbadges.org/wiki/copywriting to see the effects of your change.
+6. Reload http://openbadges.mikeandcordelia.com/en-US/ to see the effects of your change.
 
 7. Repeat steps 4-6 until you're happy with the changes you've made.
 
